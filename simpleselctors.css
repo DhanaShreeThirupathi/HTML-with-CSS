@@ -1,0 +1,18 @@
+
+/* tag name selctor */
+nav{
+    background-color: yellow;
+}
+h2{
+    color: brown;
+}
+#logo{
+    color: blue;
+}
+.para{
+    background-color: black;
+    color: blue;
+}
+h3,h4,#para2{
+    background-color: pink;
+}

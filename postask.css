@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ nav{
+    padding: 30px;
+    height: 100px;
+    width: 100vw;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    position: fixed;
+    top: 0px;
+    
+ }
+ ul{
+    text-transform: uppercase;
+    display: flex;
+    gap: 30px;
+ }
+ main{
+    background-color: skyblue;
+    height: 400px;
+    width: 100vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-top: 30px;
+    padding-left: 40px;
+    padding-right: 40px;
+    margin-top: 100px;
+ }
+ div{
+    height: 300px;
+    width: 300px;
+    border: 1px solid white;
+    background-color: aliceblue;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+ }
+
+p{
+    font-weight: bold;
+    padding: 10px 10px;
+}
+
+.section{
+    height: 200px;
+    width: 100vw;
+    background-color: lightyellow;
+}
+.section > h2{
+    text-transform: capitalize;
+    color: green;
+    padding-bottom: 10px;
+    padding-top: 10px;
+
+    
+}
+.section > .offer{
+    color: red;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 5px red;
+    position: sticky;
+    top: 100px;
+}
+
+ iframe{
+    width: 177vw;
+    height: 300px;
+ }
+
+ .contact{
+    height: 300px;
+    width: 100vw;
+    background-color: bisque;
+ }
+ form{
+    height: 200px;
+    width: 50vw;
+    background-color: yellow;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+ }
+ input{
+    padding: 7px 200px;
+    border-radius: 5px;
+    margin-bottom: 7px;
+ }
+
+ footer{
+    height: 100px;
+    width: 100vw;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ }

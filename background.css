@@ -1,0 +1,23 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    height: 100vh;
+    background: linear-gradient(orange, white, green); 
+    /* background: linear-gradient(to right orange, white, green); */
+
+}
+ .container > .inner{
+    height: 500px;
+    width: 700px;
+    background-color: white;
+    border-radius: 20px;
+
+   background-image: url("https://tse3.mm.bing.net/th/id/OIP.EttXI8MlAWqigW58oAQGBAHaEK?pid=Api&P=0&h=180");
+    background-repeat: no-repeat;
+    
+    background-size: contain;
+ }

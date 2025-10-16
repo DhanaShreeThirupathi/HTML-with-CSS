@@ -1,0 +1,50 @@
+main{
+    background-color: antiquewhite;
+}
+main>h1{
+    text-align: center;
+    text-transform: capitalize;
+    letter-spacing: 2px;
+    color: red;
+    text-shadow: 2px -2px 1px black;
+    text-decoration: underline;
+    text-decoration-style: wavy;
+}
+main >p::first-letter{
+    font-size: 30px;
+    color: brown;
+}
+main>p{
+    font-size: 20px;
+    text-indent: 60px   ;
+}
+main>p::first-line{
+    font-style: italic;
+    font-weight: bold;
+}
+main >p::after{
+    content: "*****";
+}
+main >p::before{
+    content: "*****";
+}
+main> h1::before{
+    content: "###";
+    color: green;
+}
+main> h1::after{
+    content: "###";
+    color: green;
+}
+main > p::selection{
+    background-color: green;
+}
+main >ul >li::marker{
+    color: blue;
+}
+main > ul > li:nth-child(2n)::marker{
+    color: red;
+}
+input[type=text]{
+    background-color: green;
+}

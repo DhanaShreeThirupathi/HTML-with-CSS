@@ -1,0 +1,36 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.orange{
+    height: 34vh;
+    background-color: orange;
+}
+
+.white{
+    height: 34vh;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+}
+
+.green{
+    height: 34vh;
+    background-color: green;
+}
+
+.white > img{
+    height: inherit;
+    animation: spin 4s linear infinite;
+}
+
+@keyframes spin{
+    from{
+        transform: rotate(0);
+    } 
+    to{
+        transform: rotate(360deg);
+    }
+    
+}

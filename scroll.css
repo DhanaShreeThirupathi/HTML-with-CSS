@@ -1,0 +1,39 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.image{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+}
+
+#c1{
+    background-image: url("https://facts.net/wp-content/uploads/2023/06/Thor-with-Hammer-2048x1280.jpg");
+
+}
+
+#c2{
+    background-image: url("https://tse2.mm.bing.net/th/id/OIP.G1AmvEz9JRCx8ThjN8Z9awHaEK?pid=Api&P=0&h=180");
+}
+
+#c3{
+    background-image: url("https://tse4.mm.bing.net/th/id/OIP._74FWr_nS8Wb1b8v0Q5KmgHaEM?pid=Api&P=0&h=180");
+}
+
+#c4{
+    background-image: url("https://tse1.mm.bing.net/th/id/OIP.xi68G3w2PYEvk1TlC_ao8QHaDt?pid=Api&P=0&h=180");
+}
+
+.image > h1{
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+    text-transform: uppercase;
+}

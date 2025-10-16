@@ -1,0 +1,42 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.outer{
+    height: 100vh;
+    background-color: bisque;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.outer > .inner{
+    height: 70%;
+    width: 30%;
+    background-color: white;
+    color: black;
+    padding: 20px 40px;
+    border-radius: 20px;
+    
+    /* to avoid overflow put scroll */
+
+    overflow: auto;
+}
+
+.inner >h1{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+p{
+    text-indent: 40px;
+    text-align: justify;
+    
+}
+
+/* to remove the scrollbar*/
+::-webkit-scrollbar{
+    display: none;
+}
